@@ -1,1 +1,0 @@
-Operator publication and readback required for planning-reports/Architect-2026-12-08-1930-CET.md. Hermes blocked the explicit Wiki push before GitHub; do not retry by another route.
