@@ -1,0 +1,1 @@
+Wiki reads work but unattended default-branch push is approval-gated. An authorized operator must publish the saved report and read it back; do not mark it published yet.
