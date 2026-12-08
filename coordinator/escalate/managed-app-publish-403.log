@@ -1,0 +1,1 @@
+2026-12-08T15:34:35+00:00	t_211460b6-run-1	Host App check passed for the target; the managed run had the repository in its allowed PR list but Git push and draft creation returned HTTP 403, including 'Method not allowed in limited mode' for the REST write. GitHub showed no branch or draft. The card was escalated, not published.
