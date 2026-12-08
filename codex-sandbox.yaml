@@ -1,0 +1,13 @@
+version: 1
+filesystem: workspace
+network:
+  enabled: true
+  mode: limited
+  allow_local_binding: false
+  domains:
+    api.github.com: allow
+    github.com: allow
+    index.crates.io: allow
+    plugins-artifacts.gradle.org: allow
+    plugins.gradle.org: allow
+    static.crates.io: allow
