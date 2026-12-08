@@ -1,0 +1,1 @@
+PR delivery cards can publish and pass independent source review but cannot complete if the target has no repository-required CI. Ask the operator to arrange a real exact-head required check or decide on a supported non-CI closeout without discarding the PR deliverable.
