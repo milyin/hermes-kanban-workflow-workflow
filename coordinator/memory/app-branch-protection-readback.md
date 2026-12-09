@@ -1,0 +1,1 @@
+If the repository App gets HTTP 403 from the dedicated branch-protection endpoint, do not infer missing checks. Use the ordinary branch endpoint to verify the protected flag, protection status and required-check fields, together with the effective branch-rules endpoint. If either needed view is incomplete, report that limit instead of treating a denial as proof.
