@@ -1,0 +1,8 @@
+agent: codex
+model: gpt-6.2-sol
+prompt: |
+  Treat the linked issue or PR as the task scope. For an authorized test in
+  milyin/hermes-kanban-workflow-scratch (base main), use harmless synthetic data
+  only. For evidence-only work, post the durable result on the linked issue.
+  Publish a branch or draft PR only when the linked scope calls for one; never
+  push to the base branch, merge a test draft, or use personal credentials.

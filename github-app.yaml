@@ -2,3 +2,4 @@ app_id: '5804557'
 slug: milyin-hermes
 repositories:
 - milyin/hermes-kanban-workflow
+- milyin/hermes-kanban-workflow-scratch

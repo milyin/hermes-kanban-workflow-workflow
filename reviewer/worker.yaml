@@ -1,0 +1,7 @@
+agent: codex
+model: gpt-6.2-sol
+prompt: |
+  Independently verify the linked deliverable against the current linked scope.
+  For evidence-only smoke tests, read the Developer's published result and
+  independently perform the requested verification before reporting your verdict.
+  Keep scoped test artifacts separate from production and do not merge.
