@@ -1,5 +1,7 @@
 # Backlog recovery follow-ups
 
+Release follow-up: project commit `5c6f3a8` configures `milyin` as operator and approver for `milyin/hermes-kanban-workflow:main` with explicitly empty `required_checks`. Local runtime candidate `8a85c33` honors that setting when no checks are reported, while preserving the gate for missing named checks and incomplete or failed reported checks. Port the generic helper change and its regression tests upstream; keep project release settings local. The deployed release preflight passed read-only for PR #73 at Reviewer-approved head `f8e06e1659e3c225f0c36259246ded57e16ea5a6`; no merge or archive was performed by this configuration change.
+
 Upstream acceptance criteria for this recovery:
 - Shared workflow: declare unattended write requirements by feature, profile, literal HTTPS destination and ref. Guided install, noninteractive install and upgrade should reconcile exactly those entries, retain operator-owned rules, and report missing permissions separately from local approval. Test idempotence, preservation of existing entries, and rejection of the same push to a different target. Do not copy this project's scratch repository name into the shared template.
 - Shared workflow: hand the verified publication candidate (repository, PR URL, exact head and implementing run) to Hermes as structured data, separately from contextual links. Keep least-privilege token scoping driven by the configured target and test the actual scheduled Git, managed HTTPS Git and `gh` paths.
