@@ -1,3 +1,5 @@
 repositories:
+  milyin/hermes-kanban-workflow:
+    base_branch: main
   milyin/hermes-kanban-workflow-scratch:
     base_branch: main
