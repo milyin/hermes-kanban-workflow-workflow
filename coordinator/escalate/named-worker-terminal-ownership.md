@@ -1,1 +1,0 @@
-The trusted in-process launch tool is installed, but Developer and Reviewer managed prompts still require the delegated terminal command. Refresh both maintained prompts to use the registered tool and verify real gateway Developer and Reviewer launch on the existing disposable card; leave the delegated-child guard in place.

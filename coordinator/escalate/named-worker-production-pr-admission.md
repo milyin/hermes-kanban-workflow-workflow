@@ -1,0 +1,1 @@
+Default board project intake is bound to scratch:main only. Authorize exact production main admission or designate an approved production binding for the existing #74 rework. Keep credential scope and Wiki/CI decisions separate; the Developer must publish from the saved checkout after admission verifies.
