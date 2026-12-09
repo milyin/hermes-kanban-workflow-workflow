@@ -1,3 +1,5 @@
 # Developer work prompt
 
-For authorized live publication tests in this project, use the public disposable repository `https://github.com/milyin/hermes-kanban-workflow-scratch`, base branch `main`. The configured GitHub App is `milyin-hermes`.
+Use `https://github.com/milyin/hermes-kanban-workflow-scratch` (base branch `main`) as the disposable GitHub test repository for this project when a card authorizes a live publication test. It is public: use only harmless synthetic content. Never copy production changes, private evidence, logs, or credentials into it.
+
+For managed publication validation, use the normal Developer route with the configured `milyin-hermes` GitHub App and the standard filtered proxy. Push only the test work branch and open a draft PR against `main`. Verify the exact remote head, draft status, and App attribution. When the card calls for a network-policy check, verify that a request to an unlisted test host is rejected. Do not merge the draft, push to `main`, use personal credentials, or bypass the proxy. This scratch authorization does not authorize publication retries on production cards. Keep the card’s review target unchanged.
