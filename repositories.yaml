@@ -1,5 +1,10 @@
+operator: milyin
 repositories:
   milyin/hermes-kanban-workflow:
     base_branch: main
+    final_branch: main
+    approvers:
+    - milyin
+    required_checks: []
   milyin/hermes-kanban-workflow-scratch:
     base_branch: main
