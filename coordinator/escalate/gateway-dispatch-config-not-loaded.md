@@ -1,1 +1,0 @@
-When the saved setting enables gateway dispatch but the live gateway started with it disabled, leave eligible work queued and get an operator-approved restart. Verify startup logs and a new claim before clearing the escalation; avoid running a competing dispatcher.
