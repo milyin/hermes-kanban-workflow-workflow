@@ -1,0 +1,1 @@
+2026-12-09T00:39:09+00:00	t_000af319-gateway-started-disabled	The pending reviewer handoff had no active run. Default config read true, but the live gateway PID started before the config edit and logged dispatcher disabled at startup. Recorded restart and independent Wiki authorization on the Review card; no restart or manual dispatch attempted.
