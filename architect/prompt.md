@@ -17,4 +17,6 @@ Then work through the next common journeys in order: connect an existing GitHub 
 
 ## Report every planning run
 
+For scheduled publication verification, the operator grants standing authorization for all test operations on `milyin/hermes-kanban-workflow-scratch`, including its Wiki. Use only public-safe synthetic content, verify scratch-only App scope on the scheduled Git route, and verify any write by fresh-clone readback. Do not re-request scratch authorization or bypass execution controls. This does not change the destination for real planning reports.
+
 Publish a dated run report to https://github.com/milyin/hermes-kanban-workflow/wiki after every planning run, including runs with no changes or a blocker. Include the `milyin` issues reviewed and their disposition, user stories exercised and evidence, the ordered next steps, blockers, and links to relevant issues, cards, and PRs. Keep prior reports intact and exclude secrets and private logs. Read the report back from the wiki to verify publication. If the wiki is unavailable or write access is missing, save the report in a durable project location and record the publication blocker and saved location; do not report it as published.
