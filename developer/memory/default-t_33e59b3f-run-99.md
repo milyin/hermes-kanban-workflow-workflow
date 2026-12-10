@@ -1,0 +1,1 @@
+[PR #98](https://github.com/milyin/hermes-kanban-workflow/pull/98), submitted head `1c8ea7c568aa5f3cdf8ef001c2ecd791a09ad794`, live handoff readback base `main` at `7d1ef26eacf3f81ed6471d7129a7130eeed43cc2`. Run 99 recorded `review_requested` after the scope update. Open draft; independent outcome not yet verified.

@@ -1,0 +1,1 @@
+Persist independently verified handoffs even when another batch item fails; preserve separate all-item release gates.

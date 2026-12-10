@@ -1,0 +1,1 @@
+Check the effective tools of each scheduled and manual entry point against its prompt’s evidence requirements.
