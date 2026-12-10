@@ -1,0 +1,1 @@
+[PR #99](https://github.com/milyin/hermes-kanban-workflow/pull/99), head `3661aca6d08e302920b1872a5470dde27296c108`, base branch `main`; live PR base at handoff readback `7d1ef26eacf3f81ed6471d7129a7130eeed43cc2`. Developer run 95 recorded `review_requested`; open PR, independent outcome not yet verified.

@@ -1,0 +1,1 @@
+Verify provider credential isolation at actual child-process boundaries in mixed-worker setups, including resume.

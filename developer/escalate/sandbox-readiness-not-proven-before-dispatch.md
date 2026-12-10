@@ -1,0 +1,1 @@
+Require effective, fail-closed tool isolation before managed dispatch; prerequisite probes and post-exit diagnostics alone do not prove enforcement.
