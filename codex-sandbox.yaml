@@ -3,7 +3,7 @@ filesystem: workspace
 network:
   enabled: true
   direct: false
-  allow_local_binding: false
+  allow_local_binding: true
   domains:
     api.github.com: allow
     github.com: allow
