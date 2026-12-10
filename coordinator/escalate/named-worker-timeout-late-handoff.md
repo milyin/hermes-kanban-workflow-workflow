@@ -1,0 +1,1 @@
+Workflow issue #93 tracks reproduction on #91 and #92, exact data to reconcile, and expected run-fenced behavior. The existing card resumed without waiting for the durable fix; no operator input needed for recovery.
