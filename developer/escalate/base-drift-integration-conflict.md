@@ -1,0 +1,1 @@
+Check the exact candidate against the current target branch before requesting independent review, especially when parallel changes touch packaging manifests.
