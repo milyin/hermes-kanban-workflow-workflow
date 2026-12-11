@@ -1,0 +1,1 @@
+Scratch issue #1 is verified complete but the scheduled App cannot close it. Request maintainer closure rather than broadening permissions or rerunning the workers.
