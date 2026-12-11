@@ -1,0 +1,1 @@
+[Draft PR #107](https://github.com/milyin/hermes-kanban-workflow/pull/107): Developer run 137 recorded `review_requested` for `d158a3d86d27a4948d8023f46a3aff0ea38eff69` against `main` at `a1a1f35c4c05829968f8d41e91b1f16833aeb863`. GitHub readback matches; card is in Review and the draft is open and unmerged, with no verified independent verdict at handoff.
