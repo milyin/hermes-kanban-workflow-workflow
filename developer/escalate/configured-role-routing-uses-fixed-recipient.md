@@ -1,0 +1,1 @@
+Verify prompt-described routing against the effective configured role and the recipient's actual memory namespace, not just the default schedule.
