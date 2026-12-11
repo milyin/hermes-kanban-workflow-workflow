@@ -1,0 +1,1 @@
+Issue #95 comment 7606777837 adds an archived multi-PR regression case: t_62cbc67f preserves exact-head independent acceptance for #74 and #87, both verified merged into main, but the installed notifier refuses Archived. Preserve the card; backfill each confirmed merge independently and idempotently once supported.
