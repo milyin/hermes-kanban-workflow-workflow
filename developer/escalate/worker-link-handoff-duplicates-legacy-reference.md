@@ -1,0 +1,1 @@
+When writing a verified PR to typed Worker links, reconcile a matching managed legacy References entry without changing unrelated card text. Test initial handoff and replay on legacy-populated cards.
