@@ -1,0 +1,1 @@
+Verify custom assignees receive every lifecycle instruction through the shared effective prompt, without relying on the default profile’s SOUL.
