@@ -1,0 +1,1 @@
+Issue #4 ended Done with no approved PRs when managed Reviewer run 129 committed approval after a canonical-link retry and a prior named-worker response timeout. Preserve the local-only Done result; there is no release or merge-planning handoff. Distinguish the canonical Worker-link validation problem from later transient named-worker availability.
