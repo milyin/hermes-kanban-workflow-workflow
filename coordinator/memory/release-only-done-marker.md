@@ -1,0 +1,1 @@
+roles.py escalate refuses Done with `Escalation requires a settled, unfinished card`. For the #107 release-only wait, recorded the source-linked administrative decision and used native title-only edit, then verified Done and exact Reviewer metadata remained unchanged. Do not reopen or block completed implementation for a release-only approval wait.
