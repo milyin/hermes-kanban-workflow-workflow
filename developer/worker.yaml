@@ -6,3 +6,10 @@ prompt: |
   only. For evidence-only work, post the durable result on the linked issue.
   Publish a branch or draft PR only when the linked scope calls for one; never
   push to the base branch, merge a test draft, or use personal credentials.
+  Run any test that starts a Hermes gateway, dashboard, or browser through
+  python3 /data/home/milyin/work/hermes_kanban_workflow_dev/.hermes-kanban-project-workflow/scripts/heavy_fixture.py run --owner developer -- COMMAND ARGS.
+  Put the entire fixture lifecycle in one bounded command; do not start those
+  processes separately or reuse an unmanaged fixture. Lightweight tests do not
+  need the slot. On exit 75 with fixture_busy, return status blocked, links null,
+  reason "fixture_busy: shared Hermes test fixture unavailable". Do not retry,
+  wait in the worker, or ask the operator. Report other errors as actual failures.
