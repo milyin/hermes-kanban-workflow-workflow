@@ -1,0 +1,1 @@
+[Draft PR #104](https://github.com/milyin/hermes-kanban-workflow/pull/104), submitted head `fd9829ea9f10ca27f9cf8e620da8a582f48666ef`, `main` base at GitHub readback `a1a1f35c4c05829968f8d41e91b1f16833aeb863`. Board recorded `review_requested` for run 128 and moved to Review. GitHub confirmed the exact open draft; no independent verdict for this head verified yet.

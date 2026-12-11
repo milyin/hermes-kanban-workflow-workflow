@@ -1,0 +1,1 @@
+Use native configuration read semantics when recording settings for reversible lifecycle operations; test acceptable documents the project parser treats differently.
