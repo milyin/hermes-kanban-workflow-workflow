@@ -1,0 +1,1 @@
+Hermes native worker owner/receipt failures can survive a staggered retry even while independent cards bind. Keep settled history and active claims intact. Related Hermes core issue NousResearch/hermes-agent#165950; an identical error does not prove a common cause. Resume only after supported same-card owner recovery or a validated runtime correction.
