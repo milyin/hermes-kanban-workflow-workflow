@@ -1,0 +1,1 @@
+Test configured capture and refresh so deployment-only generated values never enter shared templates and genuine edits survive.

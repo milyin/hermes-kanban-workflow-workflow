@@ -1,0 +1,1 @@
+Bind ordinary PR handoffs to the intended repository, source branch and exact tested commit before editing durable state or requesting review.

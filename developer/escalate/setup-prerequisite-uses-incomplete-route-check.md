@@ -1,0 +1,1 @@
+Use the runtime's local credential prerequisite checks in every setup route; keep prerequisite reporting separate from installing declarations or proving remote access.

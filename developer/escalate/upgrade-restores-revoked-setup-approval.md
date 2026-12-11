@@ -1,0 +1,1 @@
+Honor recorded setup ownership when deciding whether routine upgrade may grant a missing approval.

@@ -1,0 +1,1 @@
+Exercise cancellation during active work and already-running teardown; verify process-group shutdown and config restoration.

@@ -1,0 +1,1 @@
+Evidence-only [scratch issue #1](https://github.com/milyin/hermes-kanban-workflow-scratch/issues/1#issuecomment-7559366982); no PR. Run 26 verified scratch `main` at `14d133b16bb9db09b3db5a7d325512f0d578f09c`, [independently approved by Reviewer run 27](https://github.com/milyin/hermes-kanban-workflow-scratch/issues/1#issuecomment-7559406962).

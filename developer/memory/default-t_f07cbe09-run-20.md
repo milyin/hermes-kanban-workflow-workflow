@@ -1,0 +1,1 @@
+Evidence-only [issue #54 item 4](https://github.com/milyin/hermes-kanban-workflow/issues/54#issuecomment-7548964219), no PR. Run 20 verified qualified skill discovery in fresh Linux CLI setup/refresh at workflow `1d801ff83d54f41098ac0226df0de6414b11ecd2`; Reviewer run 21 approved the bounded result. The historical macOS warning was not resolved by this handoff.

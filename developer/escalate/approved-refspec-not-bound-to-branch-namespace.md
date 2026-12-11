@@ -1,0 +1,1 @@
+Validate the actual stored and used refspec, with branch-only namespace tests and synthetic ambiguous-name controls.

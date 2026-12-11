@@ -1,0 +1,1 @@
+Require repeated clean exits of native test fixtures, including teardown after bootstrap writers have stopped.

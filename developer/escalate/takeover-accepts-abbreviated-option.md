@@ -1,0 +1,1 @@
+Verify operator takeover only accepts the exact documented opt-in and rejected variants have no side effects.

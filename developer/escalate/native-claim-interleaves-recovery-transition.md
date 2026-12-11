@@ -1,0 +1,1 @@
+Test a real gateway tick between recovery transitions; a workflow process lock does not fence native claims.

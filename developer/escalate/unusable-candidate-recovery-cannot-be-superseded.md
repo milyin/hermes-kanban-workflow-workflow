@@ -1,0 +1,1 @@
+Verify explicit restart can supersede an unusable recovery receipt without making ordinary retries republish.

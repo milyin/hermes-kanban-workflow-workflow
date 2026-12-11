@@ -1,0 +1,1 @@
+Discover read-only upgrade prerequisites from the same effective profile and scheduled configuration that executes the feature.

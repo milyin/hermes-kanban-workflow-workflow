@@ -1,0 +1,1 @@
+Match a scheduled result to a fresh completed native turn, not independent request and proxy-success markers.

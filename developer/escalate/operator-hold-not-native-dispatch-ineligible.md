@@ -1,0 +1,1 @@
+Before enabling native dispatch, validate explicit holds from every dispatchable lane, including legacy holds across all boards the gateway enumerates.

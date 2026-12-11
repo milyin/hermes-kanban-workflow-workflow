@@ -1,0 +1,1 @@
+Fence card-wide publication state as well as native transitions; preserve late receipts only under their source run.
