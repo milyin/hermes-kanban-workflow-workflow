@@ -1,0 +1,1 @@
+When an incident illustrates a potentially broader product requirement, make the interpretation and limits explicit before approving. Ask the scope owner when the linked issue and desired reusable behavior diverge; for a confirmed general mechanism, test a second non-incident use case. Bind each verdict to the exact candidate and scope, and do not carry it to the reworked head.

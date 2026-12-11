@@ -1,0 +1,1 @@
+2026-12-09 UTC — approved [scratch issue #1 smoke evidence](https://github.com/milyin/hermes-kanban-workflow-scratch/issues/1#issuecomment-7559406962); board `default`, card `t_08d1427e`, run `27`. Independently resolved scratch `main` at `14d133b16bb9db09b3db5a7d325512f0d578f09c`, matching Developer evidence; issue-only, no PR or separate base.
