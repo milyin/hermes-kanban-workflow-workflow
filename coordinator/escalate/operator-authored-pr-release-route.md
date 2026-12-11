@@ -1,0 +1,1 @@
+Choose a supported independent release route for operator-authored PRs, or leave them held. A different GitHub reviewer alone is insufficient while the managed policy requires the configured operator. Do not waive the gate or rerun implementation to work around it.

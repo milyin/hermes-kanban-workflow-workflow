@@ -1,0 +1,1 @@
+2026-12-11T00:19:18+00:00	default-t_33e59b3f-98-4639c27	Current policy names milyin as project approver; live PR #98 is authored by milyin. The installed release helper rejects this same-author case before checking formal approval. Independent Reviewer run 104 is intact; the card remains Done and marked NEEDS YOU.
