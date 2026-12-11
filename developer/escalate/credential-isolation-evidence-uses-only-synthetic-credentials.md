@@ -1,0 +1,1 @@
+For live credential-isolation acceptance, arrange an authorized scratch-only competing identity in advance and distinguish simulated evidence from live proof.

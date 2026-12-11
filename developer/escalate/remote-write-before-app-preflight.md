@@ -1,0 +1,1 @@
+Trace all remote writes from the shared maintenance entry point and verify that every required App permission check precedes the first remote mutation.
