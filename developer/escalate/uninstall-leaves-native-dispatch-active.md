@@ -1,0 +1,1 @@
+Verify uninstall disables every dispatch owner across restart, including native services that do not read project markers.
