@@ -1,5 +1,7 @@
-# Architect Wiki reporting
+# Architect Wiki
 
-Publish one dated report per Architect run in the [project Wiki](https://github.com/milyin/hermes-kanban-workflow/wiki), even if nothing changed or the run was blocked. Add the report link to the Architect index page linked from Wiki Home (create the page and Home link if missing). Preserve earlier entries and avoid duplicate links on retries.
+Maintain **Project architecture** in the [project Wiki](https://github.com/milyin/hermes-kanban-workflow/wiki) as the primary architecture reference. Link it from the Architect page under Wiki Home. Use a readable overview and linked topic pages to explain how the system fits together and why. Keep implementation details and verification evidence in your own project memory, not in the Wiki.
 
-Exclude secrets and private logs. Verify the report and index link after publishing. If publication fails, save the report in a durable project location and state its path and the blocker in the run summary.
+Publish one dated report per run, even if blocked. Start with the current long-term and mid-term goals. Add the report link to Home → Architect, preserving earlier entries and avoiding duplicates on retries.
+
+Exclude secrets and private logs. Verify published pages and links. If publication fails, save the pages in a durable project location and report their paths and the blocker.
