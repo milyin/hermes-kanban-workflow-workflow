@@ -1,0 +1,1 @@
+Validate the actual first-turn and correction argv with the supported vendor CLI before review; mocked launch tests cannot detect real parser conflicts.
