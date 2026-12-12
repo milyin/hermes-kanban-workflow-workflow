@@ -1,0 +1,1 @@
+Confirm whether the deployment-local Copilot policy override is still required and identify a maintenance window for the validated update. Keep t_ef6de39c in NEEDS YOU Triage. Recommend isolated reconciliation preserving both edits if the local override is required.
