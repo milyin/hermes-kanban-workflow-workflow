@@ -1,0 +1,1 @@
+[Draft PR #124](https://github.com/milyin/hermes-kanban-workflow/pull/124), Developer run 188 `review_requested` verifies handoff of `f35854ca438d73c584cb25ea272cba31e74eff8e` to `main` at `6062276d927c49272de79b9a49fba279fda9d217` (GitHub readback). No independent verdict or merge verified on this handoff.

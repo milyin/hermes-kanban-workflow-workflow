@@ -1,0 +1,1 @@
+Require durable implementer-claim provenance for recovered delivery evidence; metadata and inferred assignee identity alone do not prove a verified handoff.
