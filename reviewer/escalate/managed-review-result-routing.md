@@ -1,0 +1,1 @@
+Managed review can publish actionable findings but fail to route them when its final result does not match the worker schema. Keep technical findings linked separately from board disposition. Verify a side-effect-free correction path and board readback before treating the finding as routed.
