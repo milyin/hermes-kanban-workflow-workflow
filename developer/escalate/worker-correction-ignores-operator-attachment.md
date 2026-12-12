@@ -1,0 +1,1 @@
+Treat operator attachment during a result correction exactly like attachment during the initial turn: stop automated routing, even if the worker has produced a valid verdict.
