@@ -23,3 +23,4 @@ prompt: 'Independently verify the linked deliverable against the current linked 
   wait in the worker, or ask the operator. Report other errors as actual failures.
 
   '
+host_mode: true
