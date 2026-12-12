@@ -1,0 +1,1 @@
+Managed Codex transport can terminate active turns across Developer and Reviewer with WebSocket 1011. Distinguish model sign-in from transport and valid-result routing; diagnose gateway/provider path before repeating failed launches.
