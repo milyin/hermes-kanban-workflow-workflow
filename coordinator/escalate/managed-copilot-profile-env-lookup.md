@@ -1,0 +1,1 @@
+Managed worker setup/launcher should tolerate an absent optional profile dotenv and honor issue-only read-only handoffs. Verify both on a normal managed Reviewer claim; avoid requiring a source write on a no-write card. A recovered local smoke is not a substitute for issue #117's separately scoped draft validation.

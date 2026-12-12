@@ -1,0 +1,1 @@
+2026-12-12T02:34:12+00:00	default-t_472b9d5d-161	Reviewer run 161 failed before managed execution with ENOENT on the Reviewer profile .env. The operator recorded a lookup correction on the same review handoff and Reviewer 163 completed; a repeatable installation-level regression is not yet demonstrated.
