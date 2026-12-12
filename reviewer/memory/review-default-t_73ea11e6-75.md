@@ -1,0 +1,1 @@
+2026-12-10 UTC — changes_requested; default/t_73ea11e6 run 75, [PR #94](https://github.com/milyin/hermes-kanban-workflow/pull/94#issuecomment-7594461861), head `7bda6b0c63c791b40b94cb8a3dd3a1e37e9b4427`, base `f2befd19dc0e26d2d1b923d7688832aa6b11731c`. Fence card-wide publication state from late workers. Superseded by `9a6872d`, merged as `7d1ef26`.

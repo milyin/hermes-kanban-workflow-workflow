@@ -1,0 +1,1 @@
+2026-12-10 UTC — changes_requested; default/t_6389b440 run 70, [PR #92](https://github.com/milyin/hermes-kanban-workflow/pull/92#issuecomment-7589050478), head `3c4ee8da4caabe56f2665f680a3cf866fa9dc57f`, base `eee33ec409e056131cdac4c606041226edd0039c`. Preserve legacy holds on all dispatched boards, not just the bound board. Superseded by `5c34ee6`, merged as `f2befd1`.

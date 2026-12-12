@@ -1,0 +1,1 @@
+2026-12-10 UTC — changes_requested; default/t_c2b9e052 run 58, [PR #91](https://github.com/milyin/hermes-kanban-workflow/pull/91#issuecomment-7583966732), head `b18b5579377642fafac94bc4191c66c2b48ef0a0`, base `03be86e68b0c9ad35b57950ff3da0a830a572c3e`. Abbreviated option triggered intervention despite the explicit `--take` criterion. Superseded by `544797a`, merged as `eee33ec`.

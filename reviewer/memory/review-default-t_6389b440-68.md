@@ -1,0 +1,1 @@
+2026-12-10 UTC — changes_requested; default/t_6389b440 run 68, [PR #92](https://github.com/milyin/hermes-kanban-workflow/pull/92#issuecomment-7588827211), head `af2687f7126714fc4c5775c88c6ae5e92958602c`, base `eee33ec409e056131cdac4c606041226edd0039c`. Preserve pre-upgrade holds outside Triage before enabling dispatch. Superseded by `5c34ee6`, merged as `f2befd1`.

@@ -1,0 +1,1 @@
+2026-12-10 UTC — changes_requested; default/t_7016986f run 83, [PR #97](https://github.com/milyin/hermes-kanban-workflow/pull/97#issuecomment-7602106634), head `c86418e4a2822e0230e2ee833e14d956bdf1ee0b`, base `7d1ef26eacf3f81ed6471d7129a7130eeed43cc2`. Honor revocation across both installer and updater grant ownership. Superseded by `95bb7e3`, merged as `1f9689b`.

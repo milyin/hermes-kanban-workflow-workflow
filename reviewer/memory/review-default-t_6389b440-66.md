@@ -1,0 +1,1 @@
+2026-12-10 UTC — changes_requested; default/t_6389b440 run 66, [PR #92](https://github.com/milyin/hermes-kanban-workflow/pull/92#issuecomment-7588525252), head `904ce381481d7b863dfa505681884d1b923d89bc`, base `eee33ec409e056131cdac4c606041226edd0039c`. Native dispatch must preserve operator holds on dependency-waiting cards. Superseded by `5c34ee6`, merged as `f2befd1`.
