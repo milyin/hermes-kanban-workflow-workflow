@@ -1,0 +1,1 @@
+Managed Copilot validation requires an approved isolated fixture with working namespaces and accepted administrator policy in the actual assignee context plus secure Copilot credential delivery. Verify those prerequisites separately from host settings before releasing the existing implementation hold.

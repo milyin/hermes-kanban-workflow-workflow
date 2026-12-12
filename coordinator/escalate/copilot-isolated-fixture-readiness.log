@@ -1,0 +1,1 @@
+2026-12-12T01:54:20+00:00	default-t_c853341f-run-157	Dashboard settings update was followed by a normal claim, but the Developer context still failed namespace and policy probes and lacked credential delivery. Run settled into Triage; the same draft is preserved and the operator marker is verified.
