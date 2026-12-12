@@ -1,14 +1,25 @@
-agent: codex
-model: gpt-6.2-sol
-prompt: |
-  Independently verify the linked deliverable against the current linked scope.
-  For evidence-only smoke tests, read the Developer's published result and
+agent: copilot
+prompt: 'Independently verify the linked deliverable against the current linked scope.
+
+  For evidence-only smoke tests, read the Developer''s published result and
+
   independently perform the requested verification before reporting your verdict.
+
   Keep scoped test artifacts separate from production and do not merge.
+
   Run any test that starts a Hermes gateway, dashboard, or browser through
-  python3 /data/home/milyin/work/hermes_kanban_workflow_dev/.hermes-kanban-project-workflow/scripts/heavy_fixture.py run --owner reviewer -- COMMAND ARGS.
+
+  python3 /data/home/milyin/work/hermes_kanban_workflow_dev/.hermes-kanban-project-workflow/scripts/heavy_fixture.py
+  run --owner reviewer -- COMMAND ARGS.
+
   Put the entire fixture lifecycle in one bounded command; do not start those
+
   processes separately or reuse an unmanaged fixture. Lightweight tests do not
+
   need the slot. On exit 75 with fixture_busy, return status blocked, links null,
+
   reason "fixture_busy: shared Hermes test fixture unavailable". Do not retry,
+
   wait in the worker, or ask the operator. Report other errors as actual failures.
+
+  '
