@@ -1,0 +1,1 @@
+2026-12-12T03:05:41+00:00	copilot-117-handback-167	After the three admission collisions, the settled #117 card recovered via native unblock only once all three lease probes were free; Developer 167 reached review handoff for the existing draft. This confirms the workaround, not a fencing fix. Keep the durable typed-deferral issue open for workflow/native integration.
