@@ -1,0 +1,1 @@
+Validate blocked worker responses before emission: report the actionable prerequisite and leave Worker links null. Keep separately verified draft identity in the linked discussion rather than attempting a handoff while blocked.
