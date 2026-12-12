@@ -1,0 +1,1 @@
+Shared named-worker handoff must preserve the real reason when a worker publishes a draft and then blocks on a separate validation prerequisite. Publication evidence must remain reconcilable without claiming acceptance. The workflow runtime owners should add an end-to-end publish-then-block contract regression that preserves the blocker and recoverable draft independently.
