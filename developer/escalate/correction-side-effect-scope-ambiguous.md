@@ -1,0 +1,1 @@
+Distinguish a prompt-only correction from enforced tool isolation in requirements and test claims; resolve ambiguity before adding runtime reconfiguration.
