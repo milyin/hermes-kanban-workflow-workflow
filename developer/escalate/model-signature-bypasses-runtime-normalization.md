@@ -1,0 +1,1 @@
+Attribute generated GitHub text to the model that produced the turn; if runtime metadata is unavailable, use Hermes model normalization and emit only a model ID.
