@@ -1,0 +1,1 @@
+2026-12-12T03:19:05+00:00	default-t_c853341f-run-168	Installed host-mode result was wrapped inside a quoted JSON reason and strict parsing rejected it; PR #118 comment 7643229478 records exact reproduction. No patch deployed, no verdict, and no retry on the unchanged route.
