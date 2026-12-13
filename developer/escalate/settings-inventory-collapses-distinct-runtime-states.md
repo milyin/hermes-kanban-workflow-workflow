@@ -1,0 +1,1 @@
+Trace settings inventory rows to their actual runtime readers and test distinguishable saved, effective, unavailable, and redacted states independently.
