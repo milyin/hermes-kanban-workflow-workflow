@@ -1,0 +1,1 @@
+[Draft PR #155](https://github.com/milyin/hermes-kanban-workflow/pull/155): run 331 handed off `69e8c28511c7e9c2870f3de589e2c870d0c17904` against `main` at `5988023ef625219dc6823501b9e5c067e7ceadb5` (GitHub readback). Matching board event records `review_requested`; no independent verdict on this candidate established at handoff.

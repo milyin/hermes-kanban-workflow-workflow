@@ -1,0 +1,1 @@
+For checkpoint-driven recovery, derive the disposition from the saved expectation and fresh evidence rather than performing recovery unconditionally in the acceptance replay.
