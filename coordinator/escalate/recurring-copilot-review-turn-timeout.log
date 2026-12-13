@@ -1,0 +1,1 @@
+2026-12-13T01:57:41+00:00	default-136-runs-242-244	Same-card Review recovery used a per-card managed Codex override and native Review restoration; gateway claim 247 verified. Technical incident and current candidate are recorded on PR #136 comment 7663990088. No global setting, credential or serving gateway change.
