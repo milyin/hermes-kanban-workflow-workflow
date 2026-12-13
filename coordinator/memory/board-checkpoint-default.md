@@ -1,0 +1,5 @@
+t_54b1d526 — Ready, Developer; same conflicting draft #133 after run 235, active_pr confirmed on installed guard and gateway. Last triggering note 2026-12-12 23:35:14 UTC; eligible from 2026-12-13 23:35:15 UTC if no newer matching note. Verify original Developer claim then; core #29458 tracks durable recovery.
+t_29c8475b — Triage, Developer; #126/PR #157 needs cross-repo authority or compatible native runtime, not a retry. Preserve hold; check discussion next pass.
+t_6be395bf — Done, Developer; PR #156 exact head accepted in Reviewer run 346, needs formal exact-head approval for release. Check live PR next pass.
+t_811f2d73 — Done, Developer; Reviewer run 368 accepted PR #152 head 3b7c752b5a04fc27633c40ab432beca512e5e309. Marked ready and verified unchanged head/main. Done-lane escalation helper refuses settled finished cards, so release-only routing is in the card comment; do not reopen. Check formal exact-head approval next pass.
+t_b8f27243 — Done, Developer; PR #161 exact head accepted in Reviewer run 366, needs formal exact-head approval for release. Check live PR next pass; no installation authority.
