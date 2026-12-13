@@ -1,0 +1,1 @@
+[PR #102](https://github.com/milyin/hermes-kanban-workflow/pull/102): run 184 handed off `e77efd091102542418a7277cd974f7de981c4881`, `main` at `6062276d927c49272de79b9a49fba279fda9d217`. Reviewer 187 approved that exact head; merged `cea5872da9525bab1c629fb04d74222bdf994bc8`. Local reconciliation is separate (t_ef6de39c).

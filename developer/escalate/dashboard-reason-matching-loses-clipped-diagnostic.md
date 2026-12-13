@@ -1,0 +1,1 @@
+Match saved diagnostics by card, run and status, not full-text equality with a clipped event; verify the user-facing result through the real dashboard.

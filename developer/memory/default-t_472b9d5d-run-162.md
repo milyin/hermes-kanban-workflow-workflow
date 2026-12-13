@@ -1,0 +1,1 @@
+[Scratch issue #5](https://github.com/milyin/hermes-kanban-workflow-scratch/issues/5), synthetic read-only smoke, no PR or commit candidate. Run 159 produced the expected output; run 162 re-handed off the evidence after Reviewer 161's token-lookup blocker. Reviewer 163 approved; GitHub writes were expressly excluded.
