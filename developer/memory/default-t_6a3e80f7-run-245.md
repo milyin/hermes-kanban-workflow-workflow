@@ -1,0 +1,1 @@
+[Draft PR #139](https://github.com/milyin/hermes-kanban-workflow/pull/139): matching `review_requested` event verifies Developer run 245 handed off `3d51d73a514f19817fc3c4477013d0d37df6bd85` to `main` at `c1e90bc068f80fdaf317b69e3d6ed5e4aea6d9ac` (GitHub readback and candidate parent). No independent verdict or merge verified at handoff.
