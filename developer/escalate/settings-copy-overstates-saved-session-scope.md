@@ -1,0 +1,1 @@
+Check user-facing settings confirmations against the exact runtime settings applied in each lifecycle path.

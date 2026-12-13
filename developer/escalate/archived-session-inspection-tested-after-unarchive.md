@@ -1,0 +1,1 @@
+Test saved-session inspection through the public entry point with the rollout still archived and the workspace gone; verify the archive remains unchanged.
