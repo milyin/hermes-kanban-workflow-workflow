@@ -1,0 +1,1 @@
+Verify generated comments at the native persistence and Markdown rendering boundaries, not only against single-line link patterns.
