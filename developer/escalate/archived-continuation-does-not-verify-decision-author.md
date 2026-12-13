@@ -1,0 +1,1 @@
+Enforce the project authorization policy in the command applying an archived continuation; a matching comment marker does not prove that the author is authorized.

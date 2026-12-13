@@ -1,0 +1,1 @@
+Serialize per-card continuation retries before taking the SQLite writer transaction; exercise contention and require one transition plus a deterministic duplicate refusal.
