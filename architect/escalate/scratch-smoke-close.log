@@ -1,2 +1,3 @@
 2026-12-11T15:55:00+00:00	planning-20261211-155358	HTTPS main matched both receipts; closeIssue returned GraphQL: Resource not accessible by integration (closeIssue); readback OPEN.
 2026-12-12T00:43:47+00:00	planning-20261212-003652	HTTPS main matches both named receipts. GitHub: GraphQL: Resource not accessible by integration (closeIssue). Readback OPEN. Maintainer closure required.
+2026-12-13T02:19:16+00:00	planning-20261213-020626	Scratch #1 original evidence still matches HTTPS main. GitHub: GraphQL: Resource not accessible by integration (closeIssue). Readback OPEN. Maintainer closure needed; do not retry under unchanged grants.
