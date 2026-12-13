@@ -1,0 +1,1 @@
+[Draft PR #145](https://github.com/milyin/hermes-kanban-workflow/pull/145): Developer run 269 handed off `2c661d5f84bb0739ea4799025a4fb39aeb96a671` against `main` at `ca6c59f0cf6276091214bffdacf9515c204298ce` (PR verification and live readback). Board recorded `review_requested`; no independent verdict verified on this candidate at handoff.

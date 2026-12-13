@@ -1,0 +1,1 @@
+Bind archived evidence to the exact candidate and independent verdict; caller-supplied checksums prove byte integrity, not historical provenance.
