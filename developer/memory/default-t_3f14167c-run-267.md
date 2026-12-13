@@ -1,0 +1,1 @@
+[Draft PR #148](https://github.com/milyin/hermes-kanban-workflow/pull/148): Developer run 267 handed off `2c5b5287b71c7ebae600125fcba702881f092071` to `main` at `ca6c59f0cf6276091214bffdacf9515c204298ce` (GitHub handoff readback). Board records `review_requested`; no independent verdict verified at handoff. Runs 251 and 260 were transport-blocked, not review verdicts.
