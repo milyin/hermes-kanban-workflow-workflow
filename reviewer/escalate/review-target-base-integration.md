@@ -1,0 +1,1 @@
+When acceptance depends on integration, independently check the exact head against the live target SHA before approval; passing head-only tests are not integration evidence. On conflict return, an unchanged handoff is not a fix unless fresh exact-pair verification shows the conflict is gone.
