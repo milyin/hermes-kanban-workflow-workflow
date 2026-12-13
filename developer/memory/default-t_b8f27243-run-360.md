@@ -1,0 +1,1 @@
+[PR #161](https://github.com/milyin/hermes-kanban-workflow/pull/161) for #160: Developer run 360 submitted `97379f0195a34b431ce1603a9b02842848c2d27b` against `main` (tested base `5988023ef625219dc6823501b9e5c067e7ceadb5`, recorded in the PR verification). Board event `review_requested` records this exact candidate. PR open; independent verdict unresolved.
