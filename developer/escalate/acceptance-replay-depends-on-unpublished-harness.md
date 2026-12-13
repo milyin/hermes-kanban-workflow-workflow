@@ -1,0 +1,1 @@
+Before handing off required native verification, confirm the reviewer can reproduce it from the exact published head and documented deployment prerequisites. Link the versioned harness and the bounded invocation; do not rely on implementation-session temporary files.
