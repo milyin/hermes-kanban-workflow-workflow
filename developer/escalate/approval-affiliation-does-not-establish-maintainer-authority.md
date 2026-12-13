@@ -1,0 +1,1 @@
+When exact-head approval must come from a maintainer, verify authority independently using trusted repository permission evidence; affiliation alone is insufficient. Test that read-only, triage, and unverified reviewers cannot authorize preparation.
