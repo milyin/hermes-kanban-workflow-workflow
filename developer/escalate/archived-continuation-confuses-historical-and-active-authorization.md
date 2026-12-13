@@ -1,0 +1,1 @@
+When an archived workflow card points to a closed historical incident, verify authorization against its designated active follow-up rather than requiring the historical issue to be open. Acceptance must also reject an unrelated issue.

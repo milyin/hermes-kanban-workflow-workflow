@@ -1,0 +1,1 @@
+[PR #156](https://github.com/milyin/hermes-kanban-workflow/pull/156): Developer run 339 handed off `d95b63be17c0ba20908f7da7c018774712509d8f` against `main` (exact submitted base SHA not established; live base at verification `5988023ef625219dc6823501b9e5c067e7ceadb5`). The open draft matched the handoff head; fresh independent review pending at verification.
