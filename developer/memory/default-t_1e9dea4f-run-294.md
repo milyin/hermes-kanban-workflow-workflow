@@ -1,0 +1,1 @@
+[PR #150](https://github.com/milyin/hermes-kanban-workflow/pull/150): Developer run 294 handed off `d77793952aa0a35304c85a42456a23c8f27adf07` against `main` at `9fafb83c4ca0d45f83dd5c22960e54d503456c6e` (GitHub readback). Matching board event records `review_requested`; Reviewer run 295 claimed it, with no independent verdict at handoff. GitHub confirmed open and unmerged.
