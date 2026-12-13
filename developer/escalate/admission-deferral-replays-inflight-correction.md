@@ -1,0 +1,1 @@
+Treat same-dispatch result correction as continuation. Bound any settling wait and recheck pressure without replaying the initial task or discarding session state.
