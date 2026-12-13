@@ -1,0 +1,1 @@
+[Draft PR #146](https://github.com/milyin/hermes-kanban-workflow/pull/146): Developer run 281 submitted `68c556cc07b3e86e7046dbbe33edce3bbbf93653` to `main` at `ca6c59f0cf6276091214bffdacf9515c204298ce` (GitHub readback). Matching board event records `review_requested`; no independent verdict at handoff. Prior rejection and lessons are recorded under run 261 and Reviewer run 278.
