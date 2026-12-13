@@ -1,0 +1,1 @@
+[Draft PR #150](https://github.com/milyin/hermes-kanban-workflow/pull/150): Developer run 305 handed off `bbd5e67fbd93cc16ccee58f0c5dbb7b06cab0264` to `main` at `9fafb83c4ca0d45f83dd5c22960e54d503456c6e` (GitHub readback). Matching board event records `review_requested` for independent review. Open draft, unmerged; no independent verdict on this candidate established at handoff.
