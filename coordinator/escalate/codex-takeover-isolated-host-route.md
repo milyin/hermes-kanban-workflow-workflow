@@ -1,0 +1,1 @@
+Workflow runtime maintainers: verify a bounded isolated host-backed path so the original Developer can complete PR #152 before/after takeover using scratch-only managed credentials. Normal redispatch into the masked nested Codex path reproduced the block. PR #152 comment 7673351180 records expected behavior. No operator consent requested.
