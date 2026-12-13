@@ -6,8 +6,11 @@ network:
   allow_local_binding: true
   domains:
     api.github.com: allow
+    files.pythonhosted.org: allow
     github.com: allow
     index.crates.io: allow
     plugins-artifacts.gradle.org: allow
     plugins.gradle.org: allow
+    pypi.org: allow
+    registry.npmjs.org: allow
     static.crates.io: allow
