@@ -1,0 +1,1 @@
+Exercise intervening state changes between configuration, scheduling, or confirmation and the actual action; assert the durable result at the action boundary before handoff.
