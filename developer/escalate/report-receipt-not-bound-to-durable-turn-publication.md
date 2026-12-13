@@ -1,0 +1,1 @@
+Treat report URLs as unverified until destination evidence binds durable content to the indexed turn.

@@ -1,0 +1,1 @@
+Recreate missing history entries from durable run metadata during finalization and replay after an initial write failure.
