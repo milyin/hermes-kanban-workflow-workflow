@@ -1,0 +1,1 @@
+Keep child-process output out of stdout reserved for machine-readable responses. Test the real caller with noisy children on both success and failure, and propagate only an allow-listed failure diagnostic.
