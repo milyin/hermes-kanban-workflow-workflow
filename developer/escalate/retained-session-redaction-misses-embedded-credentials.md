@@ -1,0 +1,1 @@
+When retaining provider history or diagnostics, redact both known launch secrets and recognizable credential patterns in strings, without corrupting event JSON.
