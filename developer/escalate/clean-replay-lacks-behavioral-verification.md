@@ -1,0 +1,1 @@
+A conflict-free Git replay and syntax checks do not establish that local behavior survives upstream API changes. Require staged behavior evidence before installation and preserve a recoverable incident if evidence is missing or verification fails.
