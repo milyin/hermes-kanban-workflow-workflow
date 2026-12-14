@@ -1,0 +1,1 @@
+When passing saved-session reviews, exercise credential redaction at the persistence boundary with recognizable synthetic credentials absent from the launch environment. Include diagnostics and parse retained events as JSON. Run the existing deferred-correction regression suite when workspace identity checks change launcher behavior.
