@@ -1,0 +1,1 @@
+An exact-head board approval can be explicitly reopened. Verify the current lane and separately verify linked review evidence before relying on an approval; preserve the historical verdict, but do not treat it as current after a return for fresh review.
