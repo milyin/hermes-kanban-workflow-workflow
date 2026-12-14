@@ -16,62 +16,100 @@ import uuid
 TAG = 'HERMES_PROJECT_HEAVY_FIXTURE_ID'
 LIVE_ROOT = Path(f'/tmp/hermes-kanban-workflow-dev-heavy-fixture-{os.getuid()}')
 BUSY = 75
+PROC = Path('/proc')
+CHILDREN = PROC / 'thread-self/children'
+# Linux __WALL includes children that do not use SIGCHLD as their exit signal.
+WAIT_ALL = 0x40000000
+CHECK_CHILD = WAIT_ALL | os.WEXITED | os.WNOHANG | os.WNOWAIT
 
 
 def emit(**fields):
     print(json.dumps(fields), flush=True)
 
 
-def tagged(token):
-    marker = f'{TAG}={token}'.encode()
-    for path in Path('/proc').iterdir():
-        if not path.name.isdecimal():
-            continue
+def namespace_pids(status):
+    for line in status.read_text().splitlines():
+        if line.startswith('NSpid:'):
+            return list(map(int, line.split()[1:]))
+    raise ValueError(f'procfs PID identity unavailable in {status}')
+
+
+def proc_children():
+    return list(map(int, CHILDREN.read_text().split()))
+
+
+def local_pid(pid, namespace_index):
+    if namespace_index == 0:
+        return pid
+    # procfs may number processes in an ancestor namespace.
+    pids = namespace_pids(PROC / str(pid) / 'status')
+    return pids[namespace_index] if namespace_index < len(pids) else None
+
+
+def signal_child(pid, namespace_index, sig):
+    try:
+        pid = local_pid(pid, namespace_index)
+        if pid is None:
+            return False
+        fd = os.pidfd_open(pid)
         try:
-            if path.stat().st_uid == os.getuid() and marker in (path / 'environ').read_bytes().split(b'\0'):
-                yield int(path.name)
-        except (FileNotFoundError, ProcessLookupError, PermissionError):
-            pass
+            # Check ownership of the exact process the pidfd refers to.
+            os.waitid(os.P_PIDFD, fd, CHECK_CHILD)
+            signal.pidfd_send_signal(fd, sig)
+            return True
+        finally:
+            os.close(fd)
+    except (FileNotFoundError, ProcessLookupError, ChildProcessError):
+        return False
+
+
+def verify_procfs():
+    pids = namespace_pids(PROC / 'self/status')
+    if not pids or pids[-1] != os.getpid():
+        raise ValueError('procfs PID identity does not match the supervisor')
+    namespace_index = len(pids) - 1
+    # A stable direct child verifies enumeration, PID translation and pidfd
+    # ownership before an arbitrary fixture command can start.
+    with subprocess.Popen(['/bin/cat'], stdin=subprocess.PIPE, stdout=subprocess.DEVNULL) as probe:
+        for pid in proc_children():
+            if local_pid(pid, namespace_index) == probe.pid and signal_child(pid, namespace_index, 0):
+                return namespace_index
+    raise ValueError("procfs cannot enumerate the supervisor's child")
 
 
 def reap():
     while True:
         try:
-            if os.waitpid(-1, os.WNOHANG)[0] == 0:
-                return
+            if os.waitpid(-1, os.WNOHANG | WAIT_ALL)[0] == 0:
+                return False
         except ChildProcessError:
-            return
+            return True
 
 
-def owned(token, supervisor=None):
-    pids = set(tagged(token))
-    if supervisor is not None:
-        # A subreaper adopts detached children even if they clear their environment.
-        pids.update(map(int, Path(f'/proc/{supervisor}/task/{supervisor}/children').read_text().split()))
-    return pids
-
-
-def clean(token, supervisor=None):
+def clean(namespace_index):
+    error = None
     for sig, duration in ((signal.SIGTERM, 1), (signal.SIGKILL, 3)):
         deadline = time.monotonic() + duration
         while time.monotonic() < deadline:
-            reap()
-            pids = owned(token, supervisor)
-            if not pids:
-                return True
-            for pid in pids:
-                try:
-                    fd = os.pidfd_open(pid)
-                    try:
-                        if pid in owned(token, supervisor):
-                            signal.pidfd_send_signal(fd, sig)
-                    finally:
-                        os.close(fd)
-                except ProcessLookupError:
-                    pass
+            reaped_all = reap()
+            try:
+                pids = proc_children()
+                # The children file can omit live children during concurrent exit.
+                if reaped_all and not pids:
+                    return True
+                for pid in pids:
+                    signal_child(pid, namespace_index, sig)
+            except OSError as exc:
+                error = exc
+            else:
+                error = None
             time.sleep(.04)
-    reap()
-    return not owned(token, supervisor)
+    reaped_all = reap()
+    if reaped_all and not proc_children():
+        return True
+    if error is not None:
+        raise error
+    return False
 
 
 def record(path, owner):
@@ -89,6 +127,7 @@ def run(args, state):
         raise ValueError('run requires a command after -- and a positive timeout')
     if ctypes.CDLL(None, use_errno=True).prctl(36, 1, 0, 0, 0) != 0:
         raise OSError(ctypes.get_errno(), 'cannot supervise fixture descendants')
+    namespace_index = verify_procfs()
     token = uuid.uuid4().hex
     child = None
     interrupted = 0
@@ -108,7 +147,7 @@ def run(args, state):
             time.sleep(.05)
         code = 128 + interrupted if interrupted else (124 if child.returncode is None else child.returncode)
     finally:
-        cleaned = clean(token, os.getpid())
+        cleaned = clean(namespace_index)
         if cleaned:
             state.unlink()
     if not cleaned:
@@ -153,11 +192,10 @@ def main():
             return 0
         if args.action == 'reset':
             if owner:
-                token = uuid.UUID(owner['token']).hex
-                if not clean(token):
-                    emit(state='stale', reason='fixture_cleanup_failed')
-                    return 74
-                state.unlink()
+                # Once the supervisor exits, a tag scan cannot account for
+                # descendants that detached and replaced their environment.
+                emit(state='stale', reason='fixture_cleanup_unverified', owner=owner['owner'])
+                return 74
             emit(state='free')
             return 0
         if owner:
@@ -166,9 +204,13 @@ def main():
         return run(args, state)
 
 
-if __name__ == '__main__':
+def cli():
     try:
-        sys.exit(main())
+        return main()
     except (OSError, ValueError, KeyError) as error:
         emit(state='error', reason='fixture_error', detail=str(error))
-        sys.exit(74)
+        return 74
+
+
+if __name__ == '__main__':
+    sys.exit(cli())
