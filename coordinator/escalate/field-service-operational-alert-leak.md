@@ -1,0 +1,1 @@
+The installed updater still emits project-board alerts for internal Field Service conflicts. Dispose of verified unclaimed operational repeats without redispatch or installation changes. Issue #144 and its existing PR #156 own the durable separation; PR #161 addresses the distinct squash-ancestry case. Keep release and installation authority separate.
