@@ -1,0 +1,1 @@
+Redact structured worker output after decoding it, not by rewriting serialized JSON. Test that host and Unsafe launch paths retain a valid routed result after redaction of escaped or quoted text.

@@ -1,0 +1,1 @@
+[PR #133](https://github.com/milyin/hermes-kanban-workflow/pull/133): Developer run 382 handed off `ddfff63332dd74c937057cd65655782b115db72b` against `main` at `c665ce7bc2298e3ff34c66d3733d65c804f67f49`. Verified matching board event and live open draft head/base. Fresh independent review unresolved at verification; not merged.
