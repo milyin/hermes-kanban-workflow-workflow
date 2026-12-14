@@ -1,0 +1,1 @@
+[PR #178](https://github.com/milyin/hermes-kanban-workflow/pull/178): Developer run 522 recorded `review_requested` for `595a3486a21dc8ca9822e53fd35af1105a5fdcce` against `main`. GitHub readback matched the submitted head and reported base `61a2b38d31ca1b63939403cfb3cd5828f9ff34f0`, open draft, mergeable. Independent verdict on this candidate unresolved; release remains on hold.
