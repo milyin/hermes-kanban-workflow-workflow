@@ -1,0 +1,3 @@
+# Newly created native boards miss workflow write guards
+
+Install-time initialization covers existing boards only. A board created later can receive its first native write before workflow guards are present, violating #126's existing acceptance criteria. Resume only with an approved Hermes runtime revision that initializes guards before the first write or authorization for the upstream companion change. Before handoff, create a board after installation and verify the native insert and update boundaries there, without relying on a subsequent maintenance pass.
