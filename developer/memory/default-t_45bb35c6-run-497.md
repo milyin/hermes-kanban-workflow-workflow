@@ -1,0 +1,1 @@
+[PR #182](https://github.com/milyin/hermes-kanban-workflow/pull/182) for issue #174: Developer run 497 handed off `ac0f3f93bfe63321da998e3b54cecff5d23360f1` against `main` (exact submitted base SHA not established). Kanban records `review_requested` for this run; independent verdict and merge are not yet verified.
