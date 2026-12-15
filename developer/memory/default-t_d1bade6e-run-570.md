@@ -1,0 +1,1 @@
+[Draft PR #193](https://github.com/milyin/hermes-kanban-workflow/pull/193): Developer run 570 handed off `9d4a447164d39c86edf23f76c9a320a93383ac20` against `main` (`901335ccfd49249b977dacaf15c3ae95a15d6814`) after reviewer run 569. Verified `review_requested`, reviewer lane, and the same open draft head on GitHub. Independent verdict and merge not yet verified.

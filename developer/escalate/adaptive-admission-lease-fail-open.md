@@ -1,0 +1,1 @@
+When a lease is required for adaptive admission, do not launch a provider after lease tracking fails. Exercise the storage failure with an active reduced cap and healthy launch metrics before handoff.
