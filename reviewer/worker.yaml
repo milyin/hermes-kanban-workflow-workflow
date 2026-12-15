@@ -24,4 +24,4 @@ prompt: 'Independently verify the linked deliverable against the current linked 
   '
 host_mode: true
 agent: copilot
-effort: max
+model: fusion-max
