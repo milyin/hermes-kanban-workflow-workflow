@@ -1,0 +1,1 @@
+Validate paths through the operation that must succeed before accepting an interactive answer. Exercise existing but unusable directories and home expansion failures in PTY regressions, checking that the same prompt reopens and that a valid next answer or deferral continues without restarting.
