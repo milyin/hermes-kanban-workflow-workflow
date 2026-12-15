@@ -1,4 +1,3 @@
-agent: copilot
 prompt: 'Independently verify the linked deliverable against the current linked scope.
 
   For evidence-only smoke tests, read the Developer''s published result and
@@ -24,3 +23,5 @@ prompt: 'Independently verify the linked deliverable against the current linked 
 
   '
 host_mode: true
+agent: copilot
+effort: max
