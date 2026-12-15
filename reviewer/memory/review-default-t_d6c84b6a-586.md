@@ -1,0 +1,1 @@
+2026-12-15 UTC — approved; default/t_d6c84b6a review run 586, [PR #198](https://github.com/milyin/hermes-kanban-workflow/pull/198), head `530281bea2d3a206783e62a26610a60378e36f8f`, base branch `main`. Board readback records the exact head in `approved_prs` and lane `done`. Merge not verified in this record.
