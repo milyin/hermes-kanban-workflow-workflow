@@ -1,0 +1,1 @@
+[PR #197](https://github.com/milyin/hermes-kanban-workflow/pull/197) candidate `0183cc7fa4258e8afdd823734dc8a19ab745d562` against `main` (exact base not established). Review run 580 requested changes; [finding](https://github.com/milyin/hermes-kanban-workflow/pull/197#issuecomment-7733409972).

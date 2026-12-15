@@ -1,0 +1,1 @@
+Track verified rejections where a downstream release gate can accept a stale reviewed base. Verify exact head and base at every gate consuming review evidence and test release-time base drift separately from already-merged receipt handling.
