@@ -1,0 +1,1 @@
+Track explicit rejection of a previously accepted installer candidate when invalid path answers terminate setup instead of retrying. Distinguish published acceptance from a routed board approval.
