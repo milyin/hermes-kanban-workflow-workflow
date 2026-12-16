@@ -1,0 +1,1 @@
+Track the three-way Reviewer worker verdict as an explicit project contract: approve to merge, approve to human review, or decline. Administrative profiles route but do not choose project verdicts. Distinguish an added contract requirement from a defect against the earlier scope.
