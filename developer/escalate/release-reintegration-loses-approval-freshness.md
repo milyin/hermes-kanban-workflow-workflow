@@ -1,0 +1,1 @@
+Treat the post-finding approval timestamp as a persistent release constraint across all later integration decisions. Replay resolved material/inconclusive holds through another mechanical integration and prove that pre-finding approvals cannot authorize release. Exercise interrupted dismissal with CRLF and distinguish automatic GitHub dismissal without issuing an API write.
