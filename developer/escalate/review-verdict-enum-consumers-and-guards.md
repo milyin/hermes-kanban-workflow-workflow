@@ -1,0 +1,1 @@
+When adding worker verdicts, audit all enum consumers, including history labels in every dashboard view. Add a coverage check for every outcome and test unsupported verdict/deliverable pairs through the real routing guard, including the accepted control.
