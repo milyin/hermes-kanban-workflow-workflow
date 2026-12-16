@@ -1,0 +1,1 @@
+Describe saved-session takeover eligibility consistently in the first guided-setup summary and the full docs. Verify the initial transcript shows the active-card and eligibility limits before model and worker choices.

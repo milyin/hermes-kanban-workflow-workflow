@@ -1,0 +1,1 @@
+Restore adaptive concurrency only after a successful terminal solo run. Exercise blocked and successful results through the worker-to-admission callback and verify only success makes the cap eligible for restoration.
