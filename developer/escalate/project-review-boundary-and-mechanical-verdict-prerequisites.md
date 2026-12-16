@@ -1,0 +1,1 @@
+Keep repository contributor instructions limited to the requested project/admin boundary. In runtime review prompts state the exact approve_to_merge prerequisites and separate them from release authorization.
