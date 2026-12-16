@@ -1,0 +1,1 @@
+An exact-head release approval can be withdrawn after the live destination advances even if GitHub still reports an unchanged PR base snapshot and mergeability. Check the target ref independently before release; reconcile, retest, re-review and obtain current authority when it moved.
