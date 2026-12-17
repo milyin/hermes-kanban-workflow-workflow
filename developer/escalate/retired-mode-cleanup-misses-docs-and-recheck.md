@@ -1,0 +1,1 @@
+When removing a mode and changing guided setup, audit active documentation separately from compatibility references and exercise interactive retry paths with no configured credential after skipped or malformed input.
