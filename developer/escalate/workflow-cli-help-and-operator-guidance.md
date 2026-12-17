@@ -1,0 +1,1 @@
+Verify CLI help under the documented minimum environment, not just the development venv. Exercise every source and installed help path without site-packages, and audit changed operator-facing help and recovery instructions for old commands or incomplete descriptions.
