@@ -1,0 +1,1 @@
+When host data is rotated by day and reconciled with UTC events, test archive discovery itself under differing writer and reader timezones rather than mocking the candidate archive list.
