@@ -1,0 +1,1 @@
+Verify managed watchdog and review recovery with late cancellation, normal provider failure, wrapped process trees, and mixed issue/Wiki evidence. Happy-path and mocked progress checks do not cover those boundaries.

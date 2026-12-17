@@ -1,0 +1,1 @@
+Before retrying a managed worker after ENOSPC, verify writable headroom at the effective launcher path and run the scoped managed preflight. Preserve the original handoff and phase; do not infer a past failing syscall or credential failure from filesystem capacity alone.
